@@ -1,0 +1,6 @@
+{
+  "name": "Halal Food & Tourist Pricing Survey",
+  "description": "An interactive, presentation-ready survey on tourist food pricing perception and halal food availability, featuring live analytics and MongoDB persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
